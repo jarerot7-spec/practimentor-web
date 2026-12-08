@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import EstadoApi from "@/components/EstadoApi";
 
 type Usuario = { nombre: string; correo: string };
 
@@ -74,6 +75,7 @@ export default function Panel() {
             PractiMentor
           </Link>
           <div className="flex items-center gap-4 text-sm">
+            <EstadoApi />
             <span className="hidden text-slate-600 sm:inline dark:text-slate-300">
               {usuario.correo}
             </span>

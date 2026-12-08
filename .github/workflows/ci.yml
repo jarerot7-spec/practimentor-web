@@ -27,3 +27,6 @@ jobs:
 
       - name: Compilar
         run: npm run build
+
+      - name: Ejecutar pruebas
+        run: npm test
