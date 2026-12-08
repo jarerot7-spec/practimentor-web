@@ -1,3 +1,5 @@
+import MenuPrincipal from "@/components/MenuPrincipal";
+
 const ciclo = [
   "Perfil",
   "Brecha",
@@ -52,33 +54,7 @@ const principios = [
 export default function Home() {
   return (
     <>
-      <header className="border-b border-slate-200 dark:border-slate-800">
-        <nav
-          aria-label="Principal"
-          className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4"
-        >
-          <span className="text-lg font-semibold tracking-tight">
-            PractiMentor
-          </span>
-          <ul className="hidden gap-6 text-sm sm:flex">
-            <li>
-              <a className="hover:underline" href="#como-funciona">
-                Cómo funciona
-              </a>
-            </li>
-            <li>
-              <a className="hover:underline" href="#agentes">
-                Agentes
-              </a>
-            </li>
-            <li>
-              <a className="hover:underline" href="#principios">
-                Principios
-              </a>
-            </li>
-          </ul>
-        </nav>
-      </header>
+      <MenuPrincipal />
 
       <main className="flex-1">
         <section className="mx-auto max-w-5xl px-6 py-20 sm:py-28">
